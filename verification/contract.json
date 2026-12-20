@@ -1,0 +1,8 @@
+{
+  "scope": "心跳阈值故障检测器，校验 0 < suspect_ms < dead_ms 与单调时间，将对端判定为 ALIVE(0)/SUSPECT(1)/DEAD(2)。",
+  "domain": "怀疑阈值 2、死亡阈值 2..4 与心跳间隔 -1..6 共 32 组故障检测判定。",
+  "mutant": [
+    "    if elapsed >= dead_ms {",
+    "    if elapsed > dead_ms {"
+  ]
+}
